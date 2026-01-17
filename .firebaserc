@@ -1,5 +1,7 @@
 {
   "projects": {
     "default": "himalayanhearth-88b6d"
-  }
+  },
+  "targets": {},
+  "etags": {}
 }
